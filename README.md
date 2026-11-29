@@ -9,7 +9,7 @@ Repository ini menyediakan service yang dapat digunakan bersama oleh beberapa pr
 | Service    | Image               |   Port | Keterangan                |
 | ---------- | ------------------- | -----: | ------------------------- |
 | MySQL      | `mysql:8.4`         | `3306` | Relational database       |
-| phpMyAdmin | `phpmyadmin:latest` | `8080` | Web interface untuk MySQL |
+| phpMyAdmin | `phpmyadmin:latest` | `8888` | Web interface untuk MySQL |
 | Redis      | `redis:7-alpine`    | `6379` | Cache & queue             |
 
 Semua service berada dalam Docker network:
@@ -78,7 +78,7 @@ MYSQL_USER=developer
 MYSQL_PASSWORD=secret
 
 MYSQL_PORT=3306
-PHPMYADMIN_PORT=8080
+PHPMYADMIN_PORT=8888
 REDIS_PORT=6379
 ```
 
@@ -145,7 +145,7 @@ docker compose up -d
 Setelah service berjalan, buka:
 
 ```text
-http://localhost:8080
+http://localhost:8888
 ```
 
 Gunakan:
@@ -362,7 +362,7 @@ MYSQL_USER=developer
 MYSQL_PASSWORD=secret
 
 MYSQL_PORT=3306
-PHPMYADMIN_PORT=8080
+PHPMYADMIN_PORT=8888
 REDIS_PORT=6379
 ```
 

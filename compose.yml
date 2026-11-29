@@ -30,7 +30,7 @@ services:
   phpmyadmin:
     image: phpmyadmin:latest
     container_name: dev-phpmyadmin
-    restart: "no"
+    restart: unless-stopped
 
     environment:
       PMA_HOST: mysql
@@ -38,7 +38,7 @@ services:
       UPLOAD_LIMIT: 256M
 
     ports:
-      - "${PHPMYADMIN_PORT:-8080}:80"
+      - "${PHPMYADMIN_PORT:-8888}:80"
 
     depends_on:
       mysql:
